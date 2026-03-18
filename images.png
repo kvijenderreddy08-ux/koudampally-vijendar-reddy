@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Example</title>
+</head>
+<body>
+
+  <h2>My IPL Teams</h2>
+
+  <img src="https://share.google/E9N1pIFXPlaJSUNus" alt="MS Dhoni" width="300" height="350">
+
+</body>
+</html>

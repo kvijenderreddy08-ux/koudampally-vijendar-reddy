@@ -1,0 +1,140 @@
+body {
+    font-family: Arial;
+    background-color: #9acd9c;
+    margin: 0;
+}
+
+header {
+    background-color: #a2ad72;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.teams {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    text-align: center;
+    margin: 20px;
+}
+
+.teams img {
+    width: 120px;
+    height: 120px;
+}
+
+.team-page {
+    padding: 20px;
+}
+
+h2 {
+    color: #004aad;
+}
+
+ul {
+    list-style-type: square;
+}
+.match-table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+.match-table th,
+.match-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.match-table th {
+    background: #004aad;
+    color: white;
+}
+
+.match-table tr:hover {
+    background: #f2f2f2;
+}
+.match-table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+.match-table th,
+.match-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.match-table th {
+    background: #004aad;
+    color: white;
+}
+
+.match-table tr:hover {
+    background: #f2f2f2;
+}
+/* Points Table Page */
+.points-header {
+    background: #004aad;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.points-section {
+    padding: 20px;
+}
+
+.points-table {
+    width: 95%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+.points-table th,
+.points-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.points-table th {
+    background: #004aad;
+    color: white;
+}
+
+.points-table tr:hover {
+    background: #f2f2f2;
+}
+
+.qualified {
+    background: #d4f7d4;
+    font-weight: bold;
+}
+
+/* Back Button */
+.back-btn {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    position: absolute;
+    left: 20px;
+    top: 18px;
+}
+.mi-bg {
+    background: #0047b3;
+    color: white;
+}

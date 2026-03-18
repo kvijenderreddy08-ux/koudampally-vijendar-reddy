@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chennai Super Kings</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+    <h1>Chennai Super Kings</h1>
+    <nav>
+        <a href="../index.html">Home</a>
+    </nav>
+</header>
+
+<div class="team-page">
+    <img src="../images/csk.png" width="150">
+
+    <h2>Captain</h2>
+    <p>Ruturaj Gaikwad</p>
+
+    <h2>Batsmen</h2>
+    <ul>
+        <li>Ruturaj Gaikwad</li>
+        <li>Ayush Mhatre</li>
+        <li>Dewald Brevis</li>
+        <li>Urvil Patel</li>
+    </ul>
+
+    <h2>All-Rounders</h2>
+    <ul>
+        <li>Shivam Dube</li>
+        <li>Nathan Ellis</li>
+    </ul>
+
+    <h2>Bowlers</h2>
+    <ul>
+        <li>Khaleel Ahmed</li>
+        <li>Matt Henry</li>
+        <li>Rahul Chahar</li>
+    </ul>
+
+    <h2>Wicket Keepers</h2>
+    <ul>
+        <li>MS Dhoni</li>
+        <li>Sanju Samson</li>
+    </ul>
+</div>
+
+</body>
+</html>
+<style>/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #168d59;
+    color: #222;
+}
+
+/* Header */
+header {
+    background-color: #ffff02;
+    color: #1a1a1a;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #1a1a1a;
+    color: #fdb913;
+}
+
+/* Team Page */
+.team-page {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* Team Logo */
+.team-page img {
+    margin-bottom: 20px;
+}
+
+/* Section Headings */
+.team-page h2 {
+    background-color: #fdb913;
+    color: #1a1a1a;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+/* Text */
+.team-page p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Lists */
+.team-page ul {
+    list-style: none;
+}
+
+.team-page ul li {
+    background-color: #fff3c4;
+    margin: 8px auto;
+    padding: 10px;
+    border-radius: 5px;
+    max-width: 300px;
+    font-weight: 500;
+}
+
+/* Hover Effect */
+.team-page ul li:hover {
+    background-color: #fdb913;
+    color: #1a1a1a;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .team-page {
+        margin: 20px;
+        padding: 20px;
+    }
+}
+</style>
